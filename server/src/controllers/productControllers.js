@@ -1,7 +1,14 @@
 const controller = {};
 const ApiError = require("../utils/apiError.js");
 const ApiResponse = require("../utils/apiResponse.js");
-const { Product, Category, Tag, Image, Review, User } = require("../models");
+const {
+  Product,
+  Category,
+  Tag,
+  Image,
+  Review,
+  User,
+} = require("../models/index.js");
 const { Op, or } = require("sequelize");
 
 controller.getAllProducts = async (req, res) => {

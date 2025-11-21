@@ -1,5 +1,18 @@
 {
   "development": {
+    "username": "ptudw",
+    "password": "YLoYbSPdCkHPct2Ze5fCVUKaOl42Ww4m",
+    "database": "ptudw_db_88v6",
+    "host": "dpg-d4g0qbqli9vc73cu63c0-a.oregon-postgres.render.com",
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  },
+  "development2": {
     "username": "super_admin",
     "password": "123456",
     "database": "ptudw_project_2025",
@@ -15,10 +28,16 @@
     "dialect": "mysql"
   },
   "production": {
-    "username": "root",
-    "password": null,
-    "database": "database_production",
-    "host": "127.0.0.1",
-    "dialect": "mysql"
+    "username": "ptudw",
+    "password": "YLoYbSPdCkHPct2Ze5fCVUKaOl42Ww4m",
+    "database": "ptudw_db_88v6",
+    "host": "dpg-d4g0qbqli9vc73cu63c0-a.oregon-postgres.render.com",
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
   }
 }
